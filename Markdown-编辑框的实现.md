@@ -19,13 +19,13 @@
 
 ### 辅助
 
-最后解析 markdown 为 html,采用开源库 markded，就不多说了，这里讲的很清楚了
+最后解析 markdown 为 html,采用开源库 markded，就不多说了，[这里](https://github.com/chjj/marked)讲的很清楚了
 
 ## 效果鉴赏
 
-![](https://oblky3j33.qnssl.com/images/markdown-editor-1.png)
-
 ![](https://oblky3j33.qnssl.com/images/markdown-editor-2.png)
+
+![](https://oblky3j33.qnssl.com/images/markdown-editor-1.png)
 
 ![](https://oblky3j33.qnssl.com/images/markdown-editor-3.png)
 
