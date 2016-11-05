@@ -25,6 +25,8 @@
 
 ![](https://oblky3j33.qnssl.com/images/markdown-editor-1.png)
 
-![](https://oblky3j33.qnssl.com/images/markdown-editor-1.png)
+![](https://oblky3j33.qnssl.com/images/markdown-editor-2.png)
 
-![](https://oblky3j33.qnssl.com/images/markdown-editor-1.png)
+![](https://oblky3j33.qnssl.com/images/markdown-editor-3.png)
+
+![](https://oblky3j33.qnssl.com/images/markdown-editor-4.png)
